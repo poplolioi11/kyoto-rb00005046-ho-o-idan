@@ -1,0 +1,61 @@
+{
+  "version": "0.2.1",
+  "base_version": "0.2.0",
+  "base_version_doi": "10.5281/zenodo.24404044",
+  "base_archive_sha256": "4d58f7530bf7f53db6267fe8edb5e1a5028e712956e0c31d289de0f2bdf0e437",
+  "concept_doi": "10.5281/zenodo.24403889",
+  "editor": "Chu, Chen-Yu",
+  "scope": "Non-blind, targeted AI reinspection of the listed image regions with earlier proposals visible. No new whole-volume review, human verification or expert review.",
+  "position_convention": "Zero-based Unicode codepoint spans in each JSON text string, end excluded. JSON arrays are zero-based. Each bbox is an approximate area [left,top,right,bottom] in pixels from the top left of the cited source at image_size.",
+  "entries": [
+    {
+      "id": "E01",
+      "unit": "f07-l-e01",
+      "json_path": "pages[6].sides[1].extras[0].text",
+      "start": 3,
+      "end": 4,
+      "before": "痛",
+      "after": "膈",
+      "candidate": "膈",
+      "decision": "採改",
+      "reason": "右小行「衝」下字左月右鬲，右下兩豎可辨，取「膈」。",
+      "source_image": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00005046%2FRB00005046_00007_0.ptif/full/2000,/0/default.jpg",
+      "image_sha256": "3c5316f35446914c6ce80a23785ff1532032f12c818fd4d692973d15a29f4b0d",
+      "image_size": [
+        2000,
+        1333
+      ],
+      "bbox": [
+        347,
+        542,
+        409,
+        741
+      ]
+    },
+    {
+      "id": "E02",
+      "unit": "f18-l-e01",
+      "json_path": "pages[17].sides[1].extras[0].text",
+      "start": 2,
+      "end": 3,
+      "before": "榮",
+      "after": "栄",
+      "candidate": "栄",
+      "decision": "採改",
+      "reason": "右小行「失」下字頂為三短筆，下接冖、木，依形記「栄」。",
+      "source_image": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00005046%2FRB00005046_00018_0.ptif/full/2000,/0/default.jpg",
+      "image_sha256": "3443db0f65669b48bc43cf9198f09ed3a0ef15acf811ec3bf27b7533f2b5a98f",
+      "image_size": [
+        2000,
+        1333
+      ],
+      "bbox": [
+        390,
+        694,
+        485,
+        1030
+      ]
+    }
+  ],
+  "retained": []
+}
